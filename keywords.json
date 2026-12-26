@@ -1,0 +1,7 @@
+{
+  "red": ["attendance", "quiz", "exam", "top hat", "canvas", "due",
+          "assignment", "homework", "submit", "deadline", "problem set", "midterm", "final", 
+          "fail", "assessment"],
+  "yellow": ["volunteer", "anyone", "raise your hand", "how many of you"],
+  "green": ["bug", "example"]
+}
